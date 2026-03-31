@@ -1,0 +1,337 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=375, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Чарт — Audiolyze</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="logo-title" onclick="location.href='../index.html'">
+      <img src="../assets/image/logo/logo.png" alt="Audiolyze" style="width: 32px; height: 32px; object-fit: contain;">
+      <span class="brand-name">Audiolyze</span>
+    </div>
+    <div class="menu-burger" id="menuBtn">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <nav class="side-menu" id="sideMenu">
+    <button class="close-menu" id="closeMenu">&times;</button>
+    <ul>
+      <li><a href="../index.html">Главная</a></li>
+      <li><a href="pages.html">Страницы</a></li>
+      <li><a href="analytics.html">Аналитика</a></li>
+      <li><a href="chart.html">Чарт</a></li>
+      <li><a href="scanner.html">Сканер</a></li>
+      <li><a href="media.html">Медиа</a></li>
+      <li><a href="help.html">Справка</a></li>
+      <li><a href="login.html" class="btn-side-login">Войти</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    <section class="chart-hero animated-fadein">
+      <h1 class="fade-in-up" style="margin-top: -15px; margin-bottom: 30px; line-height: 1.2;"><span style="display: block; font-size: 0.45em; color: #888; text-transform: uppercase; letter-spacing: 4px; margin-bottom: 15px;">Audiolyze</span><span style="color:#fff; font-size: 1.4em;">Чарт</span></h1>
+      <p class="fade-in-up delay-1">Актуальный рейтинг самых популярных релизов. Больше слушателей — выше релиз в чарте.</p>
+    </section>
+
+    <section class="chart-list-wrap">
+      <div class="chart-header-row slide-up delay-2">
+        <div class="chart-col-rank">М</div>
+        <div class="chart-col-track">Выпуск</div>
+        <div class="chart-col-stats">Прирост</div>
+      </div>
+      <div class="chart-list">
+
+        <div class="chart-item slide-up" style="transition-delay: 0.0s;">
+            <div class="chart-rank top-1">♛</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-1.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Aeterna</div>
+                <div class="chart-track-artist">txoko</div>
+                <div class="chart-track-date">Релиз 24 Февраля, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +261 302</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.05s;">
+            <div class="chart-rank top-2">2</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-2.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Детокс</div>
+                <div class="chart-track-artist">Static Love</div>
+                <div class="chart-track-date">Релиз 24 Февраля, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +207 154</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.1s;">
+            <div class="chart-rank top-3">3</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-3.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">heavy energy</div>
+                <div class="chart-track-artist">yukoNw</div>
+                <div class="chart-track-date">Релиз 23 Марта, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +200 680</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.15000000000000002s;">
+            <div class="chart-rank">4</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-4.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Today was a good day</div>
+                <div class="chart-track-artist">FLICKmaster</div>
+                <div class="chart-track-date">Релиз 27 Февраля, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +179 732</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.2s;">
+            <div class="chart-rank">5</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-5.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Мотивационная</div>
+                <div class="chart-track-artist">DVT</div>
+                <div class="chart-track-date">Релиз 12 Марта, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +143 363</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.25s;">
+            <div class="chart-rank">6</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-6.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Deep Space</div>
+                <div class="chart-track-artist">Alex K</div>
+                <div class="chart-track-date">Релиз 01 Марта, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +132 100</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.30000000000000004s;">
+            <div class="chart-rank">7</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-7.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Night Drift</div>
+                <div class="chart-track-artist">The Runners</div>
+                <div class="chart-track-date">Релиз 15 Февраля, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +120 540</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.35000000000000003s;">
+            <div class="chart-rank">8</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-8.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Summer Vibes</div>
+                <div class="chart-track-artist">Beatbox</div>
+                <div class="chart-track-date">Релиз 08 Марта, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +115 230</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.4s;">
+            <div class="chart-rank">9</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-9.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Neon Pulse</div>
+                <div class="chart-track-artist">Synthwave</div>
+                <div class="chart-track-date">Релиз 22 Января, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +108 900</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.45s;">
+            <div class="chart-rank">10</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-10.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Eclipse</div>
+                <div class="chart-track-artist">DJ Astro</div>
+                <div class="chart-track-date">Релиз 30 Января, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +99 450</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.5s;">
+            <div class="chart-rank">11</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-11.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Sunrise</div>
+                <div class="chart-track-artist">Cosmic</div>
+                <div class="chart-track-date">Релиз 05 Марта, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +95 120</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.55s;">
+            <div class="chart-rank">12</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-12.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Gravity</div>
+                <div class="chart-track-artist">Lumina</div>
+                <div class="chart-track-date">Релиз 18 Февраля, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +88 333</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.6000000000000001s;">
+            <div class="chart-rank">13</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-13.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Limitless</div>
+                <div class="chart-track-artist">Red Glow</div>
+                <div class="chart-track-date">Релиз 11 Марта, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +82 100</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.65s;">
+            <div class="chart-rank">14</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-14.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Lost in City</div>
+                <div class="chart-track-artist">Starfall</div>
+                <div class="chart-track-date">Релиз 14 Марта, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +79 500</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.7000000000000001s;">
+            <div class="chart-rank">15</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-15.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Midnight Walk</div>
+                <div class="chart-track-artist">Nebula</div>
+                <div class="chart-track-date">Релиз 28 Февраля, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +75 220</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.75s;">
+            <div class="chart-rank">16</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-16.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Ocean Wave</div>
+                <div class="chart-track-artist">Nova</div>
+                <div class="chart-track-date">Релиз 02 Марта, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +71 800</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.8s;">
+            <div class="chart-rank">17</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-17.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Silence</div>
+                <div class="chart-track-artist">Orbit</div>
+                <div class="chart-track-date">Релиз 20 Февраля, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +68 400</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.8500000000000001s;">
+            <div class="chart-rank">18</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-18.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Aurora</div>
+                <div class="chart-track-artist">Quasar</div>
+                <div class="chart-track-date">Релиз 17 Февраля, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +65 110</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.9s;">
+            <div class="chart-rank">19</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-19.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Wildfire</div>
+                <div class="chart-track-artist">Pulsar</div>
+                <div class="chart-track-date">Релиз 09 Марта, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +62 050</div>
+            </div>
+        </div>
+        <div class="chart-item slide-up" style="transition-delay: 0.9500000000000001s;">
+            <div class="chart-rank">20</div>
+            <div class="chart-cover-placeholder" style="background: url('../assets/image/convertio.in_chart-20.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+            <div class="chart-track-info">
+                <div class="chart-track-title">Stellar</div>
+                <div class="chart-track-artist">Zenith</div>
+                <div class="chart-track-date">Релиз 26 Января, 2026</div>
+            </div>
+            <div class="chart-stats">
+                <div class="stats-val"><span class="trend-up">▲</span> +59 900</div>
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+      <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="../assets/image/logo/logo.png" alt="Audiolyze" style="width: 28px; height: 28px; object-fit: contain;">
+        <span class="brand-name">audiolyze</span>
+      </div>
+
+      <div class="footer-socials">
+        <a href="../index.html" class="footer-social-btn">
+          <svg viewBox="0 0 24 24"><path d="M19.14 7.05c.16-.54 0-.9-.63-.9h-1.71c-.54 0-.77.29-.9.6 0 0-.88 2.15-2.12 3.53-.4.4-.58.53-.85.53-.13 0-.32-.13-.32-.61V7.05c0-.54-.16-.78-.6-.78H9.49c-.33 0-.53.25-.53.48 0 .5.74.63.82 2.07v3.13c0 .68-.12.81-.39.81-.72 0-2.46-2.16-3.5-4.63-.2-.57-.41-.8-1-.8H3.18C2.58 7.05 2.45 7.33 2.45 7.65c0 .58.74 3.46 3.46 7.27C7.72 17.51 10.28 18.75 12.6 18.75c1.4 0 1.57-.31 1.57-.85v-1.98c0-.6.13-.72.63-.72.36 0 1 .18 2.46 1.58 1.68 1.68 1.95 2.46 2.85 2.46h1.71c.6 0 .9-.3.72-.9-.23-.74-1.06-1.68-2.16-2.92-.81-.95-1.18-1.6-1.18-1.95 0-.41.2-.82.68-1.46 1.56-2.15 1.83-3.46 1.83-4.06z" fill="#fff"/></svg>
+        </a>
+        <a href="../index.html" class="footer-social-btn">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.18-.08-.05-.19-.02-.27 0-.12.03-1.99 1.27-5.59 3.71-.53.36-1.01.54-1.44.53-.47-.01-1.38-.27-2.06-.49-.83-.27-1.49-.42-1.43-.88.03-.24.36-.49.99-.75 3.86-1.68 6.43-2.79 7.71-3.32 3.66-1.52 4.42-1.78 4.92-1.79.11 0 .36.03.49.13.11.08.14.19.15.28.01.07.02.21 0 .26z" fill="#fff"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-split">
+      <div class="footer-split-left">
+        <div class="footer-split-label">Телефон</div>
+        <a href="tel:+79622342124" class="footer-split-val">+7 (962) 234-21-24</a>
+        
+        <div class="footer-split-label" style="margin-top: 15px;">Email</div>
+        <a href="mailto:contact@audiolyze.com" class="footer-split-val">contact@audiolyze.com</a>
+      </div>
+      <div class="footer-split-right">
+        <div class="footer-split-label">Представитель</div>
+        <div class="footer-split-val">Власов Артем Анатольевич</div>
+        
+        <div class="footer-split-label" style="margin-top: 15px;">Адрес</div>
+        <div class="footer-split-val">ул. Ручьёвский пр-т,<br>д.12, г. Мурино</div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Audiolyze
+    </div>
+  </footer>
+
+  
+
+<script src="../assets/js/script.js"></script>
+</body>
+</html>
+
+

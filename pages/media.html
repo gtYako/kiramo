@@ -1,0 +1,201 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=375, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Медиа — Audiolyze</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+      <header class="header">
+    <div class="logo-title" onclick="location.href='../index.html'">
+      <img src="../assets/image/logo/logo.png" alt="Audiolyze" style="width: 32px; height: 32px; object-fit: contain;">
+      <span class="brand-name">Audiolyze</span>
+    </div>
+    <div class="menu-burger" id="menuBtn">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+  <nav class="side-menu" id="sideMenu">
+    <button class="close-menu" id="closeMenu">×</button>
+    <ul>
+      <li><a href="../index.html">Главная</a></li>
+      <li><a href="pages.html">Страницы</a></li>
+      <li><a href="analytics.html">Аналитика</a></li>
+      <li><a href="chart.html">Чарт</a></li>
+      <li><a href="scanner.html">Сканер</a></li>
+      <li><a href="media.html">Медиа</a></li>
+      <li><a href="help.html">Справка</a></li>
+      <li><a href="login.html" class="btn-side-login">Войти</a></li>
+    </ul>
+  </nav>
+  <main class="main-content media-page">
+    
+    <section class="media-banner-slider">
+      <div class="banner-track" id="bannerTrack">
+        <div class="banner-slide">
+          <img src="../assets/image/banner-1.webp" alt="Banner 1" class="banner-bg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+          <div class="banner-content">
+            <span class="banner-tags">ИНТЕРВЬЮ ИИ</span>
+            <h2>«Недосягаемые инструменты становятся доступными»</h2>
+            <p>О роли ИИ в развитии индустрии</p>
+          </div>
+        </div>
+        <div class="banner-slide">
+          <img src="../assets/image/banner-2.webp" alt="Banner 2" class="banner-bg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+          <div class="banner-content">
+            <span class="banner-tags">СОВЕТЫ ПРОДЮСЕР</span>
+            <h2>Как найти свой уникальный звук</h2>
+            <p>Практическое руководство для новичков</p>
+          </div>
+        </div>
+        <div class="banner-slide">
+          <img src="../assets/image/banner-3.webp" alt="Banner 3" class="banner-bg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+          <div class="banner-content">
+            <span class="banner-tags">ТРЕНДЫ 2026</span>
+            <h2>Музыкальные тренды этого года</h2>
+            <p>Что слушают миллионы</p>
+          </div>
+        </div>
+      </div>
+      <div class="banner-controls">
+        <button class="banner-btn prev" id="bannerPrev">&lt;</button>
+        <div class="banner-dots" id="bannerDots"></div>
+        <button class="banner-btn next" id="bannerNext">&gt;</button>
+      </div>
+    </section>
+
+    
+    <section class="blog-section">
+      <h2 class="blog-title">Блог</h2>
+      
+      
+      <div class="filter-tags" id="filterTags">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="yandex">Яндекс Музыка</button>
+        <button class="filter-btn" data-filter="spotify">Spotify</button>
+        <button class="filter-btn" data-filter="vk">VK Музыка</button>
+        <button class="filter-btn" data-filter="apple">Apple Music</button>
+      </div>
+
+      
+      <div class="blog-grid" id="blogGrid">
+        
+        
+        <article class="blog-card" data-category="yandex spotify">
+          <div class="card-image-wrap">
+            <img src="../assets/image/tutorial-1.webp" alt="Tutorial 1" class="card-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+            <div class="play-icon">▶</div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Как настроить алгоритмы волновых рекомендаций</h3>
+            <p class="card-author">Советы экспертов Яндекс &amp; Spotify</p>
+            <div class="card-tags">
+              <span class="card-tag">Яндекс Музыка</span>
+              <span class="card-tag">Spotify</span>
+            </div>
+            <button class="btn-read-more" onclick="openModal('modal-1')">Подробнее</button>
+          </div>
+        </article>
+
+        
+        <article class="blog-card" data-category="vk">
+          <div class="card-image-wrap">
+            <img src="../assets/image/tutorial-2.webp" alt="Tutorial 2" class="card-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+            <div class="play-icon">▶</div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Продвижение трека в VK Студии с нуля</h3>
+            <p class="card-author">Пошаговое руководство</p>
+            <div class="card-tags">
+              <span class="card-tag">VK Музыка</span>
+            </div>
+            <button class="btn-read-more" onclick="openModal('modal-2')">Подробнее</button>
+          </div>
+        </article>
+
+        
+        <article class="blog-card" data-category="apple">
+          <div class="card-image-wrap">
+            <img src="../assets/image/tutorial-3.webp" alt="Tutorial 3" class="card-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+            <div class="play-icon">▶</div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Секреты мастеринга для Apple Music</h3>
+            <p class="card-author">Dolby Atmos и Spatial Audio</p>
+            <div class="card-tags">
+              <span class="card-tag">Apple Music</span>
+            </div>
+            <button class="btn-read-more" onclick="openModal('modal-3')">Подробнее</button>
+          </div>
+        </article>
+
+        
+        <article class="blog-card" data-category="spotify">
+          <div class="card-image-wrap">
+            <img src="../assets/image/tutorial-4.webp" alt="Tutorial 4" class="card-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+            <div class="play-icon">▶</div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Идеальная обложка для Canvas</h3>
+            <p class="card-author">Как зацепить слушателя</p>
+            <div class="card-tags">
+              <span class="card-tag">Spotify</span>
+            </div>
+            <button class="btn-read-more" onclick="openModal('modal-4')">Подробнее</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    
+    <div class="modal-overlay" id="modalOverlay">
+      
+      <div class="modal-window" id="modal-1">
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+        <div class="modal-image-wrap">
+          <img src="../assets/image/tutorial-1.webp" alt="Tutorial 1" class="modal-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+          <div class="stop-icon">▶</div>
+        </div>
+        <h2>Как настроить алгоритмы волновых рекомендаций</h2>
+        <p>В этом видеоуроке мы детально разберем, как алгоритмы Spotify и Яндекса анализируют ваши треки...</p>
+        <p>Вы узнаете про важность первых 30 секунд, параметры скип-рейта и как попадать в редакторские плейлисты.</p>
+      </div>
+      
+      <div class="modal-window" id="modal-2">
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+        <div class="modal-image-wrap">
+          <img src="../assets/image/tutorial-2.webp" alt="Tutorial 2" class="modal-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+          <div class="stop-icon">▶</div>
+        </div>
+        <h2>Продвижение трека в VK Студии с нуля</h2>
+        <p>Узнайте самые эффективные способы запуска таргетированной рекламы и работы с сообществами в VK...</p>
+        <p>Мы разберем кабинеты артиста и как анализировать конверсию прослушиваний.</p>
+      </div>
+      
+      <div class="modal-window" id="modal-3">
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+        <div class="modal-image-wrap">
+          <img src="../assets/image/tutorial-3.webp" alt="Tutorial 3" class="modal-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+          <div class="stop-icon">▶</div>
+        </div>
+        <h2>Секреты мастеринга для Apple Music</h2>
+        <p>Apple Music диктует свои строгие правила для качества звука. В этом уроке мы покажем процесс мастеринга в формате Apple Digital Masters.</p>
+        <p>Также затронем тему Spatial Audio и Dolby Atmos для создания уникального эффекта погружения.</p>
+      </div>
+      
+      <div class="modal-window" id="modal-4">
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+        <div class="modal-image-wrap">
+          <img src="../assets/image/tutorial-4.webp" alt="Tutorial 4" class="modal-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'#333\'/></svg>'">
+          <div class="stop-icon">▶</div>
+        </div>
+        <h2>Идеальная обложка для Canvas</h2>
+        <p>Зацикленные видео в Spotify — это отличный инструмент повышения вовлеченности (до +145% репостов).</p>
+        <p>Узнайте, как создать и загрузить идеальный Canvas, который заставит слушателей задержаться на вашем треке.</p>
+      </div>
+    </div>
+  </main>
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

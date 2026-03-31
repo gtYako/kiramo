@@ -1,0 +1,239 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=375, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Audiolyze — Инструменты для музыкантов</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="logo-title" onclick="location.href='index.html'">
+      <img src="assets/image/logo/logo.png" alt="Audiolyze" style="width: 32px; height: 32px; object-fit: contain;">
+      <span class="brand-name">Audiolyze</span>
+    </div>
+    <div class="menu-burger" id="menuBtn">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <nav class="side-menu" id="sideMenu">
+    <button class="close-menu" id="closeMenu">×</button>
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="pages/pages.html">Страницы</a></li>
+      <li><a href="pages/analytics.html">Аналитика</a></li>
+      <li><a href="pages/chart.html">Чарт</a></li>
+      <li><a href="pages/scanner.html">Сканер</a></li>
+      <li><a href="pages/media.html">Медиа</a></li>
+      <li><a href="pages/help.html">Справка</a></li>
+      <li><a href="pages/login.html" class="btn-side-login">Войти</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+
+    <section class="hero animated-fadein">
+      <h1 class="hero-title fade-in-up">
+        Инструменты для развития вашей <br>
+        <span class="red-bg">музыкальной</span><br>
+        <span class="red-bg">карьеры</span>
+      </h1>
+      <p class="hero-subtitle fade-in-up delay-1">
+        Увеличивайте прослушивания вашей музыки во всех стримингах. Продвижение с Audiolyze — это просто, быстро и эффективно.
+      </p>
+
+      <div class="banner-composition fade-in-up delay-2">
+        <div class="phone-right" style="position: absolute; top: 10px; right: 0; width: 50%; max-width: 200px; height: 350px; border-radius: 30px; z-index: 0; border: 8px solid #222; box-shadow: 0 10px 20px rgba(0,0,0,0.5); background: #000; overflow: hidden; animation: float-slow 6s ease-in-out infinite;">
+          <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 40%; height: 15px; background: #222; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px; z-index: 2;"></div>
+          <img src="assets/image/analytic.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block;" alt="Analytic">
+        </div>
+        <div class="phone-left" style="position: absolute; top: 40px; left: 10px; width: 50%; max-width: 200px; height: 350px; border-radius: 30px; z-index: 1; border: 8px solid #222; box-shadow: 0 10px 20px rgba(0,0,0,0.5); background: #000; overflow: hidden; animation: float-slow 5s ease-in-out infinite;">
+          <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 40%; height: 15px; background: #222; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px; z-index: 2;"></div>
+          <img src="assets/image/analytic-2.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block;" alt="Analytic 2">
+        </div>
+
+        <div class="badge badge-nitro">
+           <img src="assets/image/logo/vk-music.png" alt="VK Music" height="18"> VK Музыка
+        </div>
+        
+        <div class="badge badge-impulse">
+           <img src="assets/image/logo/yandex-music.png" alt="Yandex" height="18"> Яндекс Музыка
+        </div>
+
+        <div class="badge badge-yandex">
+           <img src="assets/image/logo/Spotify.png" alt="Spotify" height="18"> Spotify 
+        </div>
+
+        <div class="badge badge-pitching">
+           <img src="assets/image/logo/Apple_Musiс.png" alt="Apple Music" height="18"> Apple Music
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section slide-up">
+      <h2 class="about-text">
+        Audiolyze поможет построить музыкальную карьеру с нуля или усилить вашу популярность в индустрии
+      </h2>
+      <button class="btn-primary pulse-btn" style="margin-bottom:20px;" onclick="location.href='pages/login.html'">Регистрация</button>
+
+      <div class="carousel">
+        <div class="carousel-track">
+          <div class="artist-card">
+            <div class="artist-photo" style="background: url('assets/image/nice-davis.webp') center/cover no-repeat; color: transparent;"></div>
+            <p>Nice Davis</p>
+          </div>
+          <div class="artist-card">
+            <div class="artist-photo" style="background: url('assets/image/stereoplona.webp') center/cover no-repeat; color: transparent;"></div>
+            <p>Стереополина</p>
+          </div>
+          <div class="artist-card">
+            <div class="artist-photo" style="background: url('assets/image/klava-koka.webp') center/cover no-repeat; color: transparent;"></div>
+            <p>Клава Кока</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-group slide-up" style="margin-top:40px;">
+        <div class="stat-item">
+            <div class="stat-num">2,5 <span class="stat-min">МЛН</span></div>
+            <div class="stat-desc">Страниц</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num">8,4 <span class="stat-min">МЛН</span></div>
+            <div class="stat-desc">Посетителей сайта в месяц</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num">688 180</div>
+            <div class="stat-desc">Артистов</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tools-section slide-up">
+      <h2 class="tools-title">
+        Все необходимые инструменты<br>для продвижения вашей музыки —<br>
+        <span class="red-bg">в личном кабинете</span>
+        <span class="red-bg">Audiolyze</span>
+      </h2>
+      <img src="assets/image/profile.webp" alt="Интерфейс профиля" style="width: 100%; height: auto; border-radius: 20px; display: block; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+    </section>
+
+    <section class="features-section slide-up">
+        <div style="text-align: center;">
+            <h2 class="feature-sec-title">Аналитика</h2>
+            <p class="feature-sec-desc">Следите за ростом своей популярности в одном личном кабинете: статистика по прослушиваниям в Яндекс Музыке, динамика роста фанбазы, портрет аудитории и многое другое</p>
+            <button class="btn-light" onclick="openModal('infoModal')">Подробнее</button>
+        </div>
+
+        <div class="feature-grid" style="margin-bottom: 20px; margin-top: 30px;">
+            <div class="feature-grid-item">
+                <div class="feat-icon"><span style="color:#6C5CE7">🌐</span></div>
+                <h3>Статистика в стриминге</h3>
+                <p>Анализируйте данные по прослушиваниям, слушателям, лайкам своих релизов и следите за ростом суперфанов</p>
+                <img src="assets/image/statistika-v-streaminge.webp" alt="Статистика в стриминге" style="width: 100%; height: auto; border-radius: 12px; margin-top: 20px; display: block;">
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section slide-up" style="padding-top:0; margin-top:-40px;">
+        <div class="feature-grid">
+            <div class="feature-grid-item">
+                <div class="feat-icon"><span style="color:#6C5CE7">🌟</span></div>
+                <h3>Сканер</h3>
+                <p>Наблюдайте в режиме реального времени за тем, в какие редакционные плейлисты Яндекс Музыки попали ваши треки</p>
+                <img src="assets/image/scaner.webp" alt="Сканер" style="width: 100%; height: auto; border-radius: 12px; margin-top: 20px; display: block;">
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="donations-section slide-up">
+      <div class="donations-card">
+         <h2 style="margin-top:0;">Донаты от фанатов на развитие творчества</h2>
+         <p>Подключайте донаты к своей странице в Яндекс Музыке и получайте поддержку от своих слушателей</p>
+         <button class="btn-white" onclick="openModal('donationsModal')">Подключить донаты</button>   
+      </div>
+    </section>
+
+    
+    <section class="pages-section slide-up">
+      <h2 style="margin-top: 10px;">Audiolyze<br>Страницы</h2>
+      <p>Создавайте страницы для продвижения релизов, концертов, подкастов и любого другого контента по удобным шаблонам и делитесь ими со своей аудиторией</p>
+      <img src="assets/image/stranici.webp" alt="Страницы" style="width: 100%; height: auto; border-radius: 12px; margin-top: 10px; display: block;">
+    </section>
+
+  </main>
+      <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="assets/image/logo/logo.png" alt="Audiolyze" style="width: 28px; height: 28px; object-fit: contain;">
+        <span class="brand-name">audiolyze</span>
+      </div>
+
+      <div class="footer-socials">
+        <a href="index.html" class="footer-social-btn">
+          <svg viewBox="0 0 24 24"><path d="M19.14 7.05c.16-.54 0-.9-.63-.9h-1.71c-.54 0-.77.29-.9.6 0 0-.88 2.15-2.12 3.53-.4.4-.58.53-.85.53-.13 0-.32-.13-.32-.61V7.05c0-.54-.16-.78-.6-.78H9.49c-.33 0-.53.25-.53.48 0 .5.74.63.82 2.07v3.13c0 .68-.12.81-.39.81-.72 0-2.46-2.16-3.5-4.63-.2-.57-.41-.8-1-.8H3.18C2.58 7.05 2.45 7.33 2.45 7.65c0 .58.74 3.46 3.46 7.27C7.72 17.51 10.28 18.75 12.6 18.75c1.4 0 1.57-.31 1.57-.85v-1.98c0-.6.13-.72.63-.72.36 0 1 .18 2.46 1.58 1.68 1.68 1.95 2.46 2.85 2.46h1.71c.6 0 .9-.3.72-.9-.23-.74-1.06-1.68-2.16-2.92-.81-.95-1.18-1.6-1.18-1.95 0-.41.2-.82.68-1.46 1.56-2.15 1.83-3.46 1.83-4.06z" fill="#fff"/></svg>
+        </a>
+        <a href="index.html" class="footer-social-btn">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.18-.08-.05-.19-.02-.27 0-.12.03-1.99 1.27-5.59 3.71-.53.36-1.01.54-1.44.53-.47-.01-1.38-.27-2.06-.49-.83-.27-1.49-.42-1.43-.88.03-.24.36-.49.99-.75 3.86-1.68 6.43-2.79 7.71-3.32 3.66-1.52 4.42-1.78 4.92-1.79.11 0 .36.03.49.13.11.08.14.19.15.28.01.07.02.21 0 .26z" fill="#fff"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-split">
+      <div class="footer-split-left">
+        <div class="footer-split-label">Телефон</div>
+        <a href="tel:+79622342124" class="footer-split-val">+7 (962) 234-21-24</a>
+        
+        <div class="footer-split-label" style="margin-top: 15px;">Email</div>
+        <a href="mailto:contact@audiolyze.com" class="footer-split-val">contact@audiolyze.com</a>
+      </div>
+      <div class="footer-split-right">
+        <div class="footer-split-label">Представитель</div>
+        <div class="footer-split-val">Власов Артем Анатольевич</div>
+        
+        <div class="footer-split-label" style="margin-top: 15px;">Адрес</div>
+        <div class="footer-split-val">ул. Ручьёвский пр-т,<br>д.12, г. Мурино</div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Audiolyze
+    </div>
+  </footer>
+
+  
+  <div id="modalOverlay" class="modal-overlay">
+    <div id="infoModal" class="modal-window">
+      <button class="close-modal" onclick="closeModal()" style="background:none; border:none; color:#fff; font-size: 24px; cursor:pointer; position: absolute; right: 20px; top: 15px;">&times;</button>
+      <h2 style="color: #fff; margin-bottom: 20px; font-weight: 600;">Подробная информация</h2>
+      <div style="color: #aaa; line-height: 1.5; font-size: 14px;">
+        <p style="margin-bottom: 15px;">Audiolyze предоставляет профессиональные инструменты для музыкантов. Наш сервис помогает вам собирать детальную аналитику, отслеживать конверсию рекламных кампаний и улучшать видимость треков в стриминговых сервисах.</p>
+        <p>Получайте глубокие инсайты о своей аудитории и принимайте решения на основе реальных данных!</p>
+      </div>
+      <button class="btn-primary" style="width: 100%; margin-top: 20px;" onclick="closeModal()">Понятно</button>
+    </div>
+
+    
+    <div id="donationsModal" class="modal-window">
+      <button class="close-modal" onclick="closeModal()" style="background:none; border:none; color:#fff; font-size: 24px; cursor:pointer; position: absolute; right: 20px; top: 15px;">&times;</button>
+      <h2 style="color: #fff; margin-bottom: 20px; font-weight: 600;">Подключение донатов</h2>
+      <div style="color: #aaa; line-height: 1.5; font-size: 14px; margin-bottom: 20px;">
+        Заполните форму ниже для подключения приёма донатов к вашей странице.
+      </div>
+      <form style="display:flex; flex-direction:column; gap:15px;" onsubmit="event.preventDefault(); closeModal();">
+        <input type="text" placeholder="Имя артиста или проекта" required style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #333; background: #222; color: #fff; box-sizing: border-box;">
+        <input type="email" placeholder="E-mail для уведомлений" required style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #333; background: #222; color: #fff; box-sizing: border-box;">
+        <input type="text" placeholder="Ссылка на Яндекс Музыку" required style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #333; background: #222; color: #fff; box-sizing: border-box;">
+        <button type="submit" class="btn-primary" style="width: 100%; margin-top: 10px;">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
+
+

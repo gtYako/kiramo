@@ -1,0 +1,460 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audiolyze - Личный кабинет</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; background: #000; color: #fff; font-family: 'Montserrat', sans-serif; max-width: 100%; overflow-x: hidden;">
+
+  <div class="dashboard-wrapper">
+    
+    
+    <header class="db-topbar">
+      <a href="../index.html" class="db-brand">
+        <img src="../assets/image/logo/logo.png" alt="Audiolyze">
+        <span>Audiolyze</span>
+      </a>
+      <a href="login.html" class="db-logout-btn">
+        <svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:currentColor;"><path d="M17 7l-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4V5z"/></svg>
+        Выйти
+      </a>
+    </header>
+
+    <div class="db-main-layout">
+      
+      <aside class="dashboard-sidebar">
+        <ul class="db-menu" id="dashboard-menu">
+          <li>
+            <a href="#" class="active" data-target="pages">
+              <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+              Страницы
+            </a>
+          </li>
+          <li>
+            <a href="#" data-target="analytics">
+              <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+              Аналитика
+            </a>
+          </li>
+          <li>
+            <a href="#" data-target="scanner">
+              <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+              Сканер
+            </a>
+          </li>
+          <li>
+            <a href="#" data-target="settings">
+              <svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.06-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.06.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .43-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.49-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
+              Настройки
+            </a>
+          </li>
+          <li>
+            <a href="#" data-target="verification">
+              <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+              Верификация
+            </a>
+          </li>
+        </ul>
+      </aside>
+
+      
+      <main class="dashboard-content">
+        
+        
+        <section id="pages" class="db-section active">
+          <div class="db-header">
+            <h2 class="db-title">Мои Страницы</h2>
+            <button class="db-create-btn db-action-btn">+ Создать смартлинк</button>
+          </div>
+
+          <div class="mock-link-card">
+            <div class="mock-link-info">
+              <h4>Мой Новый Сингл - "Ночной Город"</h4>
+              <p>audiolyze.com/link/nochnoy-gorod • Создано: 12 марта 2026</p>
+            </div>
+            <div class="mock-link-actions">
+              <button class="mock-btn btn-copy-link" data-link="audiolyze.com/link/nochnoy-gorod">Копировать ссылку</button>
+              <button class="mock-btn btn-show-stats" style="background: rgba(108, 92, 231, 0.2); color: #fff; border-color: #6C5CE7;">Статистика</button>
+            </div>
+          </div>
+
+          <div class="mock-link-card">
+            <div class="mock-link-info">
+              <h4>Альбом "Эволюция"</h4>
+              <p>audiolyze.com/link/evolution-album • Создано: 05 января 2026</p>
+            </div>
+            <div class="mock-link-actions">
+              <button class="mock-btn btn-copy-link" data-link="audiolyze.com/link/evolution-album">Копировать ссылку</button>
+            </div>
+          </div>
+
+          <div class="mock-link-card" style="opacity: 0.6;">
+            <div class="mock-link-info">
+              <h4>Подкаст: Интервью [Черновик]</h4>
+              <p>Не опубликовано • Изменено: Вчера</p>
+            </div>
+            <div class="mock-link-actions">
+              <button class="mock-btn">Редактировать</button>
+            </div>
+          </div>
+        </section>
+
+        
+        <section id="analytics" class="db-section">
+          <div class="db-header">
+            <h2 class="db-title">Аналитика аудитории</h2>
+            <select class="db-select" id="analytics-range">
+              <option>За 30 дней</option>
+              <option>За 7 дней</option>
+              <option>Все время</option>
+            </select>
+          </div>
+
+          <div class="db-stats-grid">
+            <div class="db-stat-card">
+              <h4>Переходы по ссылкам</h4>
+              <div class="val" style="color: #6C5CE7;">14,582</div>
+            </div>
+            <div class="db-stat-card">
+              <h4>Прослушивания в VK Музыка</h4>
+              <div class="val">8,241</div>
+            </div>
+            <div class="db-stat-card">
+              <h4>Конверсия</h4>
+              <div class="val">56.5%</div>
+            </div>
+          </div>
+
+          
+          <div class="mock-chart">
+            <h3 class="mock-chart-title">Динамика переходов</h3>
+            <div class="mock-bar-container" style="height: 200px;">
+              <div style="flex: 1; display:flex; align-items:flex-end; height: 100%;"><div class="mock-bar" style="height: 30%; background: #444;" data-val="2.1k"></div></div>
+              <div style="flex: 1; display:flex; align-items:flex-end; height: 100%;"><div class="mock-bar" style="height: 45%; background: #444;" data-val="3.5k"></div></div>
+              <div style="flex: 1; display:flex; align-items:flex-end; height: 100%;"><div class="mock-bar" style="height: 60%; background: #444;" data-val="5.0k"></div></div>
+              <div style="flex: 1; display:flex; align-items:flex-end; height: 100%;"><div class="mock-bar" style="height: 90%; background: #6c5ce7;" data-val="8.2k"></div></div>
+              <div style="flex: 1; display:flex; align-items:flex-end; height: 100%;"><div class="mock-bar" style="height: 75%; background: #444;" data-val="6.1k"></div></div>
+              <div style="flex: 1; display:flex; align-items:flex-end; height: 100%;"><div class="mock-bar" style="height: 50%; background: #444;" data-val="4.2k"></div></div>
+              <div style="flex: 1; display:flex; align-items:flex-end; height: 100%;"><div class="mock-bar" style="height: 65%; background: #444;" data-val="5.5k"></div></div>
+            </div>
+            <div class="mock-bar-labels">
+              <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+            </div>
+          </div>
+        </section>
+
+        
+        <section id="scanner" class="db-section">
+          <div class="db-header">
+            <h2 class="db-title">Сканер плейлистов</h2>
+            <button class="db-create-btn db-action-btn">Добавить артиста</button>
+          </div>
+          
+          <p style="color: #888; margin-bottom: 25px;">Отслеживание присутствия треков в редакторских и пользовательских плейлистах.</p>
+
+          <div class="db-scanner-item">
+            <div class="scanner-track">
+              <div class="scanner-art" style="background: url('../assets/image/convertio.in_chart-1.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+              <div class="scanner-info">
+                <h4>Ночной Город</h4>
+                <p>Ваш трек добавлен в 3 плейлиста: "Русские Хиты", "Новинки Недели" и еще 1</p>
+              </div>
+            </div>
+            <div class="scanner-status">В топ-чартах (+12 позиций)</div>
+          </div>
+
+          <div class="db-scanner-item">
+            <div class="scanner-track">
+              <div class="scanner-art" style="background: url('../assets/image/convertio.in_chart-2.webp') center/cover no-repeat; color: transparent; font-size: 0;"></div>
+              <div class="scanner-info">
+                <h4>Эволюция - Интро</h4>
+                <p>Ваш трек добавлен в плейлист: "Инди Электроника"</p>
+              </div>
+            </div>
+            <div class="scanner-status" style="background: rgba(255, 255, 255, 0.1); color: #fff;">Без изменений</div>
+          </div>
+        </section>
+
+        
+        <section id="settings" class="db-section">
+          <div class="db-header">
+            <h2 class="db-title">Настройки аккаунта</h2>
+          </div>
+          
+          <div class="db-settings-group">
+            <h3 style="margin-top:0; margin-bottom: 20px; font-weight:600;">Основная информация</h3>
+            <div class="db-input-group">
+              <label>Имя артиста / Проекта</label>
+              <input type="text" value="Мой Проект">
+            </div>
+            <div class="db-input-group">
+              <label>Изображение (Аватар)</label>
+              <div style="background: #222; border: 1px dashed #444; margin-top:5px; border-radius:6px; padding: 20px; text-align:center; color:#888;">
+                Загрузить (Форма для картинки)
+              </div>
+            </div>
+            <div class="db-input-group">
+              <label>Email для уведомлений</label>
+              <input type="email" value="user@example.com">
+            </div>
+            <div class="db-input-group">
+              <label>Ссылка на ваш сайт или соцсеть</label>
+              <input type="text" value="https://vk.com/music">
+            </div>
+            <button class="db-create-btn db-action-btn" style="margin-top: 10px;">Сохранить изменения</button>
+          </div>
+
+          <div class="db-settings-group">
+            <h3 style="margin-top:0; margin-bottom: 20px; font-weight:600;">Интеграция пикселей</h3>
+            <div class="db-input-group">
+              <label>VK Реклама (ID Пикселя)</label>
+              <input type="text" placeholder="VK-RTRG-XXXXXX-XXXXX">
+            </div>
+            <div class="db-input-group">
+              <label>Яндекс.Метрика (Номер счетчика)</label>
+              <input type="text" placeholder="XXXXXXXX">
+            </div>
+            <button class="db-create-btn db-action-btn" style="margin-top: 10px;">Применить</button>
+          </div>
+        </section>
+
+        
+        <section id="verification" class="db-section">
+          <div class="db-header">
+            <h2 class="db-title">Верификация</h2>
+          </div>
+          
+          <div class="db-banner">
+            <h3>Получите галочку артиста</h3>
+            <p>Верифицированный статус расширяет возможности статистики, позволяет загружать кастомные фоны на смартлинки и подтверждает вашу подлинность.</p>
+            
+            <div style="background: #000; padding: 20px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #333;">
+              <div class="db-input-group">
+                <label>Документ, удостоверяющий личность (фото)</label>
+                <div style="background: #222; border: 1px dashed #444; border-radius:6px; padding: 20px; text-align:center; color:#888;">
+                  Форма для загрузки картинки
+                </div>
+              </div>
+              <div class="db-input-group">
+                <label>UPC любого вашего релиза (найти можно у дистрибьютора)</label>
+                <input type="text" placeholder="Например: 198002345678">
+              </div>
+              <div class="db-input-group">
+                <label>Ссылка на карточку музыканта в VK</label>
+                <input type="text" placeholder="https://vk.com/artist/...">
+              </div>
+              <div class="db-input-group">
+                <label>Ссылка на карточку музыканта Яндекс Музыка</label>
+                <input type="text" placeholder="https://music.yandex.ru/artist/...">
+              </div>
+            </div>
+            
+            <button class="db-banner-btn db-action-btn">Отправить заявку на верификацию</button>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    
+    <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="../assets/image/logo/logo.png" alt="Audiolyze" style="width: 28px; height: 28px; object-fit: contain;">
+        <span class="brand-name">audiolyze</span>
+      </div>
+
+      <div class="footer-socials">
+        <a href="../index.html" class="footer-social-btn">
+          <svg viewBox="0 0 24 24"><path d="M19.14 7.05c.16-.54 0-.9-.63-.9h-1.71c-.54 0-.77.29-.9.6 0 0-.88 2.15-2.12 3.53-.4.4-.58.53-.85.53-.13 0-.32-.13-.32-.61V7.05c0-.54-.16-.78-.6-.78H9.49c-.33 0-.53.25-.53.48 0 .5.74.63.82 2.07v3.13c0 .68-.12.81-.39.81-.72 0-2.46-2.16-3.5-4.63-.2-.57-.41-.8-1-.8H3.18C2.58 7.05 2.45 7.33 2.45 7.65c0 .58.74 3.46 3.46 7.27C7.72 17.51 10.28 18.75 12.6 18.75c1.4 0 1.57-.31 1.57-.85v-1.98c0-.6.13-.72.63-.72.36 0 1 .18 2.46 1.58 1.68 1.68 1.95 2.46 2.85 2.46h1.71c.6 0 .9-.3.72-.9-.23-.74-1.06-1.68-2.16-2.92-.81-.95-1.18-1.6-1.18-1.95 0-.41.2-.82.68-1.46 1.56-2.15 1.83-3.46 1.83-4.06z" fill="#fff"/></svg>
+        </a>
+        <a href="../index.html" class="footer-social-btn">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.18-.08-.05-.19-.02-.27 0-.12.03-1.99 1.27-5.59 3.71-.53.36-1.01.54-1.44.53-.47-.01-1.38-.27-2.06-.49-.83-.27-1.49-.42-1.43-.88.03-.24.36-.49.99-.75 3.86-1.68 6.43-2.79 7.71-3.32 3.66-1.52 4.42-1.78 4.92-1.79.11 0 .36.03.49.13.11.08.14.19.15.28.01.07.02.21 0 .26z" fill="#fff"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-split">
+      <div class="footer-split-left">
+        <div class="footer-split-label">Телефон</div>
+        <a href="tel:+79622342124" class="footer-split-val">+7 (962) 234-21-24</a>
+        
+        <div class="footer-split-label" style="margin-top: 15px;">Email</div>
+        <a href="mailto:contact@audiolyze.com" class="footer-split-val">contact@audiolyze.com</a>
+      </div>
+      <div class="footer-split-right">
+        <div class="footer-split-label">Представитель</div>
+        <div class="footer-split-val">Власов Артем Анатольевич</div>
+        
+        <div class="footer-split-label" style="margin-top: 15px;">Адрес</div>
+        <div class="footer-split-val">ул. Ручьёвский пр-т,<br>д.12, г. Мурино</div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Audiolyze
+    </div>
+  </footer>
+  </div>
+
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const menuLinks = document.querySelectorAll('.db-menu a');
+      const sections = document.querySelectorAll('.db-section');
+
+      menuLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          menuLinks.forEach(l => l.classList.remove('active'));
+          sections.forEach(s => s.classList.remove('active'));
+          link.classList.add('active');
+          const targetId = link.getAttribute('data-target');
+          if (targetId) document.getElementById(targetId).classList.add('active');
+        });
+      });
+
+      const toast = document.getElementById('toast');
+      const showToast = (msg, isError = false) => {
+        if(!toast) return;
+        toast.textContent = msg;
+        toast.style.background = isError ? '#ff4757' : '#2ed573';
+        toast.classList.add('show');
+        setTimeout(() => { toast.classList.remove('show'); }, 3000);
+      };
+
+      const actionBtns = document.querySelectorAll('.db-action-btn');
+      actionBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const container = btn.closest('.db-settings-group') || btn.closest('.db-banner');
+          if (container) {
+            const inputs = container.querySelectorAll('input:not([type="file"])');
+            let allValid = true;
+            inputs.forEach(input => {
+              if(input.value.trim() === '') {
+                allValid = false;
+                input.classList.add('error');
+              } else {
+                input.classList.remove('error');
+              }
+              input.addEventListener('input', () => input.classList.remove('error'), {once:true});
+            });
+
+            if(!allValid) {
+              showToast('Пожалуйста, заполните все обязательные поля', true);
+              return;
+            }
+          }
+          showToast('Действие успешно выполнено!');
+        });
+      });
+
+      const aRange = document.getElementById('analytics-range');
+      if (aRange) {
+        aRange.addEventListener('change', (e) => {
+          const val = e.target.value;
+          const statVals = document.querySelectorAll('.db-stat-card .val');
+          const bars = document.querySelectorAll('.mock-bar');
+          
+          if (val.includes('30')) {
+             statVals[0].textContent = '14,582';
+             statVals[1].textContent = '8,241';
+             statVals[2].textContent = '56.5%';
+             const h = [30, 45, 60, 90, 75, 50, 65];
+             const t = ['2.1k','3.5k','5.0k','8.2k','6.1k','4.2k','5.5k'];
+             bars.forEach((b,i) => { b.style.height = h[i]+'%'; b.setAttribute('data-val', t[i]); });
+          } else if (val.includes('7')) {
+             statVals[0].textContent = '3,215';
+             statVals[1].textContent = '1,104';
+             statVals[2].textContent = '48.1%';
+             const h = [15, 25, 40, 70, 50, 30, 80];
+             const t = ['400','750','1.2k','2.1k','1.5k','900','2.5k'];
+             bars.forEach((b,i) => { b.style.height = h[i]+'%'; b.setAttribute('data-val', t[i]); });
+          } else {
+             statVals[0].textContent = '148,930';
+             statVals[1].textContent = '95,120';
+             statVals[2].textContent = '61.2%';
+             const h = [60, 55, 65, 100, 85, 75, 95];
+             const t = ['15k','14k','18k','25k','22k','19k','24k'];
+             bars.forEach((b,i) => { b.style.height = h[i]+'%'; b.setAttribute('data-val', t[i]); });
+          }
+        });
+      }
+
+        // Копирование ссылки
+        const copyBtns = document.querySelectorAll('.btn-copy-link');
+        copyBtns.forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const link = btn.getAttribute('data-link');
+            if(link) {
+              navigator.clipboard.writeText(link).then(() => {
+                showToast('Ссылка скопирована!');
+              }).catch(() => {
+                showToast('Ошибка при копировании', true);
+              });
+            }
+          });
+        });
+
+        // Модальное окно статистики
+        const statBtns = document.querySelectorAll('.btn-show-stats');
+        const modalOverlay = document.getElementById('modalOverlay');
+        const statsModal = document.getElementById('statsModal');
+        const closeModalBtn = document.querySelectorAll('.close-modal');
+
+        const closeAllModals = () => {
+          if (modalOverlay) {
+             modalOverlay.classList.remove('active');
+             document.querySelectorAll('.modal-window').forEach(m => m.classList.remove('active'));
+          }
+        };
+        window.closeAllModals = closeAllModals;
+
+        statBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+             if (modalOverlay && statsModal) {
+               modalOverlay.classList.add('active');
+               statsModal.classList.add('active');
+             }
+          });
+        });
+
+        if (closeModalBtn) closeModalBtn.forEach(btn => btn.addEventListener('click', closeAllModals));
+        if (modalOverlay) modalOverlay.addEventListener('click', (e) => {
+          if (e.target === modalOverlay) closeAllModals();
+        });
+      });
+    </script>
+    
+<div id="modalOverlay" class="modal-overlay">
+  <div id="statsModal" class="modal-window" style="max-width: 400px; width: 100%; border-radius: 12px; background: #111;">
+    <button class="close-modal" style="background:none; border:none; color:#fff; font-size: 24px; cursor:pointer; position: absolute; right: 20px; top: 15px;">&times;</button>
+    <h2 style="color: #fff; margin-bottom: 20px; font-weight: 600;">Краткая статистика</h2>
+    <div style="display: flex; flex-direction: column; gap: 15px;">
+       <div style="background: #222; padding: 15px; border-radius: 8px;">
+          <div style="font-size: 0.8rem; color: #aaa;">Переходы за неделю</div>
+          <div style="font-size: 1.5rem; font-weight: 700; color: #6C5CE7;">1,542</div>
+       </div>
+       <div style="background: #222; padding: 15px; border-radius: 8px;">
+          <div style="font-size: 0.8rem; color: #aaa;">Уникальные слушатели</div>
+          <div style="font-size: 1.5rem; font-weight: 700; color: #fff;">890</div>
+       </div>
+       <div style="background: #222; padding: 15px; border-radius: 8px;">
+          <div style="font-size: 0.8rem; color: #aaa;">Популярный сервис</div>
+          <div style="font-size: 1.5rem; font-weight: 700; color: #fff;">VK Музыка</div>
+       </div>
+    </div>
+    <button class="mock-btn" style="width: 100%; margin-top: 20px; background: #6c5ce7; color: white;" onclick="closeAllModals()">Закрыть</button>
+  </div>
+</div>
+
+
+<div id="toast" class="toast-msg"></div>
+
+</body>
+</html>

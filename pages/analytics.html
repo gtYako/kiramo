@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=375, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Аналитика — Audiolyze</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="logo-title" onclick="location.href='../index.html'">
+      <img src="../assets/image/logo/logo.png" alt="Audiolyze" style="width: 32px; height: 32px; object-fit: contain;">
+      <span class="brand-name">Audiolyze</span>
+    </div>
+    <div class="menu-burger" id="menuBtn">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <nav class="side-menu" id="sideMenu">
+    <button class="close-menu" id="closeMenu">×</button>
+    <ul>
+      <li><a href="../index.html">Главная</a></li>
+      <li><a href="pages.html">Страницы</a></li>
+      <li><a href="analytics.html">Аналитика</a></li>
+      <li><a href="chart.html">Чарт</a></li>
+      <li><a href="scanner.html">Сканер</a></li>
+      <li><a href="media.html">Медиа</a></li>
+      <li><a href="help.html">Справка</a></li>
+      <li><a href="login.html" class="btn-side-login">Войти</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    
+            <section class="analytics-hero animated-fadein">
+      <div class="analytics-hero-title-container fade-in-up">
+        <h1 class="analytics-title" style="margin-top: 40px; text-align:center;">
+          Аналитика<br>
+          <span style="font-weight: 500; font-size: 26px;">по страницам</span>
+        </h1>
+      </div>
+
+                  <div class="stat-cards-wrapper fade-in-up delay-1" style="position:relative; height: 320px; width: 100%; max-width: 375px; margin-top:20px; z-index:2;">  
+        <div class="analytics-chart-bg" style="position:absolute; bottom:0; left:0; width:100%; height:200px; z-index:1;">
+          <svg viewBox="0 0 375 200" fill="none" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:100%; opacity:0.9;">
+   
+             
+             <path d="M0,190 L50,175 L100,185 L150,155 L200,165 L250,140 L300,150 L375,130" stroke="#4a39b3" stroke-width="2" fill="none"/>
+
+             
+             <path d="M0,135 L50,115 L100,125 L150,85 L200,100 L250,65 L300,90 L375,60" stroke="#b29cfc" stroke-width="2" fill="none"/>
+
+             
+             <path d="M0,80 L50,55 L100,70 L150,30 L200,50 L250,15 L300,40 L375,20" stroke="url(#lineGrad)" stroke-width="4" fill="none"/>
+
+             
+             <path d="M0,80 L50,55 L100,70 L150,30 L200,50 L250,15 L300,40 L375,20 L375,200 L0,200 Z" fill="url(#fillGrad)" opacity="0.4"/>
+             <defs>
+               <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">       
+                 <stop stop-color="#6d5ce6" />
+                 <stop offset="1" stop-color="#b29cfc" />
+               </linearGradient>
+               <linearGradient id="fillGrad" x1="0" y1="0" x2="0" y2="1">       
+                 <stop stop-color="#6d5ce6" stop-opacity="0.5"/>
+                 <stop offset="1" stop-color="#6d5ce6" stop-opacity="0"/>       
+               </linearGradient>
+             </defs>
+          </svg>
+        </div>
+        <div class="stat-cards-container" style="margin-top:0;">
+          <div class="stat-card c1" style="top:20px; left:20px; right:auto; background: linear-gradient(135deg, rgba(109,92,230,0.8), rgba(40,40,40,0.9)); border: 1px solid #6d5ce6; border-radius:12px; width: 140px; padding: 8px 15px; height: 62px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; box-shadow: 0 4px 15px rgba(109,92,230,0.2);">
+            <span style="color:#dcd6ff;">Слушатели</span>
+            <strong>70 090</strong>
+          </div>
+          <div class="stat-card c3" style="top:110px; right:20px; left:auto; background: linear-gradient(135deg, rgba(178,156,252,0.8), rgba(40,40,40,0.9)); border: 1px solid #b29cfc; border-radius:12px; width: 140px; padding: 8px 15px; height: 62px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; box-shadow: 0 4px 15px rgba(178,156,252,0.2);">
+              <span style="color:#eae1ff;">Просмотры</span>
+              <strong>32 400</strong>
+            </div>
+          <div class="stat-card c2" style="top:200px; left:20px; right:auto; background: linear-gradient(135deg, rgba(74,57,179,0.8), rgba(20,20,20,0.9)); border: 1px solid #4a39b3; border-radius:12px; width: 140px; padding: 8px 15px; height: 62px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; box-shadow: 0 4px 15px rgba(74,57,179,0.2);">
+            <span style="color:#cdc7ff;">Клики</span>
+            <strong>15 630</strong>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-primary btn-full pulse-btn fade-in-up delay-2" style="margin-top:10px; width:90%; max-width:280px; font-size:16px; padding:16px; z-index:3;">Зарегистрироваться</button>
+    </section>
+
+    
+    <section class="info-block slide-up" style="margin-top: -60px; padding-top: 20px; position:relative; z-index:5;">
+      <h2 class="info-title">Зачем вам аналитика?</h2>
+      <p class="info-desc">
+        Понимание своей аудитории — ключ к успешной музыкальной карьере. Эффективная аналитика помогает отслеживать, откуда приходят слушатели, какие рекламные кампании работают лучше всего, и на что стоит направить маркетинговый бюджет.
+      </p>
+    </section>
+
+    
+    <section class="benefits-block slide-up">
+      <h2 class="info-title" style="margin-bottom:30px;">Что вы узнаете с Audiolyze</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">🌍</div>
+          <h3>Источники трафика</h3>
+          <p>Понимайте, из каких стран, городов и источников (соцсети, органика) приходят ваши будущие суперфаны.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🎯</div>
+          <h3>Эффективность платформ</h3>
+          <p>Сравнивайте конверсии между Яндекс Музыкой, VK, Spotify и другими площадками, чтобы сфокусироваться на главном.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">📈</div>
+          <h3>Глубокие воронки</h3>
+          <p>Отслеживайте путь своего слушателя: от первого просмотра вашей страницы до целевого клика и перехода в стриминг.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="help-redirect-block slide-up">
+      <h2>Остались вопросы?</h2>
+      <p>Перейдите в раздел справки, где мы подробно рассказываем о настройке каждой страницы, чтобы ваша аналитика начала работать на вас уже сегодня.</p>
+      <button class="btn-light" onclick="location.href='help.html'">Перейти в Справку</button>
+    </section>
+
+  </main>
+      <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="../assets/image/logo/logo.png" alt="Audiolyze" style="width: 28px; height: 28px; object-fit: contain;">
+        <span class="brand-name">audiolyze</span>
+      </div>
+
+      <div class="footer-socials">
+        <a href="../index.html" class="footer-social-btn">
+          <svg viewBox="0 0 24 24"><path d="M19.14 7.05c.16-.54 0-.9-.63-.9h-1.71c-.54 0-.77.29-.9.6 0 0-.88 2.15-2.12 3.53-.4.4-.58.53-.85.53-.13 0-.32-.13-.32-.61V7.05c0-.54-.16-.78-.6-.78H9.49c-.33 0-.53.25-.53.48 0 .5.74.63.82 2.07v3.13c0 .68-.12.81-.39.81-.72 0-2.46-2.16-3.5-4.63-.2-.57-.41-.8-1-.8H3.18C2.58 7.05 2.45 7.33 2.45 7.65c0 .58.74 3.46 3.46 7.27C7.72 17.51 10.28 18.75 12.6 18.75c1.4 0 1.57-.31 1.57-.85v-1.98c0-.6.13-.72.63-.72.36 0 1 .18 2.46 1.58 1.68 1.68 1.95 2.46 2.85 2.46h1.71c.6 0 .9-.3.72-.9-.23-.74-1.06-1.68-2.16-2.92-.81-.95-1.18-1.6-1.18-1.95 0-.41.2-.82.68-1.46 1.56-2.15 1.83-3.46 1.83-4.06z" fill="#fff"/></svg>
+        </a>
+        <a href="../index.html" class="footer-social-btn">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.18-.08-.05-.19-.02-.27 0-.12.03-1.99 1.27-5.59 3.71-.53.36-1.01.54-1.44.53-.47-.01-1.38-.27-2.06-.49-.83-.27-1.49-.42-1.43-.88.03-.24.36-.49.99-.75 3.86-1.68 6.43-2.79 7.71-3.32 3.66-1.52 4.42-1.78 4.92-1.79.11 0 .36.03.49.13.11.08.14.19.15.28.01.07.02.21 0 .26z" fill="#fff"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-split">
+      <div class="footer-split-left">
+        <div class="footer-split-label">Телефон</div>
+        <a href="tel:+79622342124" class="footer-split-val">+7 (962) 234-21-24</a>
+        
+        <div class="footer-split-label" style="margin-top: 15px;">Email</div>
+        <a href="mailto:contact@audiolyze.com" class="footer-split-val">contact@audiolyze.com</a>
+      </div>
+      <div class="footer-split-right">
+        <div class="footer-split-label">Представитель</div>
+        <div class="footer-split-val">Власов Артем Анатольевич</div>
+        
+        <div class="footer-split-label" style="margin-top: 15px;">Адрес</div>
+        <div class="footer-split-val">ул. Ручьёвский пр-т,<br>д.12, г. Мурино</div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Audiolyze
+    </div>
+  </footer>
+
+  
+
+<script src="../assets/js/script.js"></script>
+</body>
+</html>
+
+
